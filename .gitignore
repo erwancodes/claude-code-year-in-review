@@ -1,0 +1,10 @@
+# Personal exports stay local
+*.png
+!.claude/skills/claude-code-year-in-review/assets/terminal.png
+!.claude/skills/claude-code-year-in-review/assets/clock.png
+!preview.png
+*.jsonl
+*.jsonl.zst
+*.jsonl.gz
+*.sqlite*
+.DS_Store
